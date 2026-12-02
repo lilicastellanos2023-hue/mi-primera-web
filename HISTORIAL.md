@@ -43,8 +43,16 @@
     bloquea el scroll de fondo.
   - 0 errores de consola y 0 recursos externos solicitados.
 
-## Temas pendientes
+### Subida a GitHub — 01/12/2026
 
+- Se subió el sitio al repositorio público
+  `https://github.com/lilicastellanos2023-hue/mi-primera-web` (rama `main`).
+- El `index.html` quedó en la raíz del repo, junto a `css/`, `js/`, `capturas/`,
+  `README.md` e `HISTORIAL.md`.
+- Se conservó el texto original del README y se agregó la documentación del sitio.
+- Commit: `3c78a0f` — “Agrega el sitio web del local de productos de limpieza”.
+
+## Temas pendientes
 - Reemplazar nombre, WhatsApp, teléfono, correo, dirección, redes y mapa reales
   (el número actual es `5491100000000`, de ejemplo).
 - Revisar precios y testimonios antes de publicar.
